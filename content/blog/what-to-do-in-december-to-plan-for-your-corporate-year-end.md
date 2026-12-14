@@ -8,6 +8,7 @@ excerpt: >-
   December is a practical time to get ahead of your corporate year end. Here are
   the key tasks to plan for, including documents, tax items, and vehicle logs.
 publishedAt: '2026-12-14'
+updatedAt: '2026-12-14'
 author: ALOE Accounting and Tax
 status: draft
 faqs:
